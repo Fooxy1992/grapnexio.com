@@ -31,8 +31,12 @@ const Landing = () => {
       </nav>
 
       {/* Hero */}
-      <section className="pt-32 pb-20 px-4">
-        <div className="container max-w-4xl text-center">
+      <section className="relative pt-32 pb-20 px-4 overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <img src={heroBg} alt="" className="w-full h-full object-cover opacity-30" width={1280} height={720} />
+          <div className="absolute inset-0 bg-gradient-to-b from-background/60 via-background/80 to-background" />
+        </div>
+        <div className="container max-w-4xl text-center relative z-10">
           <h1 className="font-display text-6xl md:text-8xl leading-none tracking-wide mb-6">
             <span className="text-foreground">GERENCIE SUA</span>
             <br />
