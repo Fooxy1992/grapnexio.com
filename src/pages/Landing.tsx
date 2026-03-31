@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { Shield, Users, QrCode, CreditCard, BarChart3, ShoppingBag } from 'lucide-react';
+import heroBg from '@/assets/hero-bjj.jpg';
 
 const features = [
   { icon: Users, title: 'Gestão de Alunos', desc: 'Cadastro completo com faixas, graus e categorias.' },
